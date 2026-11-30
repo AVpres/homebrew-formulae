@@ -1,8 +1,8 @@
 class BashAvpres < Formula
   desc "Bash scripts for audiovisual preservation"
   homepage "https://reto.ch/Bash_AVpres/"
-  url "https://reto.ch/releases/bash-avpres-2026-05-18.tar.gz"
-  sha256 "7fcba6b6a06d6f18b41f819ae4ce6950bf23247ac79ee283cb1a5e31660ef066"
+  url "https://reto.ch/releases/bash-avpres-2026-12-01.tar.gz"
+  sha256 "806bdf5b08b200a75a0f2bf69c1e0a8ff5bd53079dd2f7c52b844dbfa50e1b4a"
   license "BSD-3-Clause"
 
   depends_on "bash"
