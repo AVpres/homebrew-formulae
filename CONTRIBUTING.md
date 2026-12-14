@@ -13,4 +13,4 @@
 - the complete, uncut console output and
 - the output of `brew config`.
 
-Thank you!
+## Thank you!
